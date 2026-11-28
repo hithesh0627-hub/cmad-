@@ -1,0 +1,55 @@
+# CMAD: Cross-Modal Affordance Distillation Default Configuration
+
+experiment_name: cmad_default_mps
+
+dataset:
+  data_root: data
+  full_shape_train_path: data/full-shape/full_shape_train_data.pkl
+  full_shape_val_path: data/full-shape/full_shape_val_data.pkl
+  partial_train_path: data/partial/partial_train_data.pkl
+  partial_val_path: data/partial/partial_val_data.pkl
+  rotate_val_path: data/rotate_val_data.pkl
+  num_points: 2048
+  image_height: 224
+  image_width: 224
+  num_views: 4
+  num_classes: 18
+  num_semantic_categories: 23
+
+hardware:
+  device: auto  # auto-detects MPS, falls back to CPU
+  num_workers: 2
+  pin_memory: false  # Not required on Apple Silicon Unified Memory
+  use_mixed_precision: false  # Keep false on MPS for numerical stability
+  max_memory_gb: 12.0
+
+model:
+  teacher_name: pointnet2_ssg
+  teacher_in_dim: 3
+  teacher_out_dim: 18
+  teacher_feature_dim: 256
+  student_name: lightweight_vla
+  vision_backbone: mobilenet_v4
+  text_dim: 256
+  cross_attention_dim: 256
+
+loss:
+  affordance_weight: 1.0
+  distillation_feature_weight: 0.5
+  distillation_pred_weight: 0.5
+  temperature: 2.0
+
+training:
+  batch_size: 16
+  eval_batch_size: 16
+  epochs: 50
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  lr_scheduler: cosine
+  warmup_epochs: 5
+  seed: 42
+  checkpoint_dir: checkpoints
+  log_dir: logs
+  save_interval_epochs: 5
+  early_stopping_patience: 10
+

@@ -1,0 +1,3787 @@
+{
+  "total_samples": 456,
+  "samples": [
+    {
+      "shape_id": "23d8f4bc9f6ef1e79ba80f08c401fbed",
+      "semantic_class": "Door",
+      "active_affordances": [
+        "openable",
+        "pushable",
+        "pull"
+      ]
+    },
+    {
+      "shape_id": "6fa3be2ac3e1cc7c2962d6cb797bc52e",
+      "semantic_class": "Door",
+      "active_affordances": [
+        "openable",
+        "pushable",
+        "pull"
+      ]
+    },
+    {
+      "shape_id": "46b71668f18dfea3e3f7a74e12a274ef",
+      "semantic_class": "Door",
+      "active_affordances": [
+        "openable",
+        "pushable"
+      ]
+    },
+    {
+      "shape_id": "635281d4766ad8fc53b254e00c99d974",
+      "semantic_class": "Door",
+      "active_affordances": [
+        "pushable",
+        "pull"
+      ]
+    },
+    {
+      "shape_id": "f41e23b98991d0f535836c728d324152",
+      "semantic_class": "Clock",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "7dc182e052ddc140bd332b3f93481432",
+      "semantic_class": "Clock",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "b602321e87ba6ffedce1f8ab000da922",
+      "semantic_class": "Clock",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "395c82f7a56b5cb0ef6c510e24348d3b",
+      "semantic_class": "Clock",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "4b317124cfa511b7e26be0306b963c93",
+      "semantic_class": "Clock",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "ee6489d2d306ca11f04a4560b57187d9",
+      "semantic_class": "Clock",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "3d027f0431baa68a9dcc4633bad27c61",
+      "semantic_class": "Clock",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "a60acab7ef47ad82642c99c10134b38c",
+      "semantic_class": "Clock",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "67f8adff4cb252bbf269315e1b3458a7",
+      "semantic_class": "Clock",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "fcdc11d9d040e18ae65235d5580cc3e0",
+      "semantic_class": "Clock",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "u3ac99406-67e2-41b5-a172-1b674c9aa2e8",
+      "semantic_class": "Dishwasher",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "b187206fe6ed4228a805114916841d69",
+      "semantic_class": "Dishwasher",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "d6b3d8434fc41179db4c5469c0c1ba80",
+      "semantic_class": "Dishwasher",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "6bf1559769018cbb354b166143712fb3",
+      "semantic_class": "Earphone",
+      "active_affordances": [
+        "grasp",
+        "listen"
+      ]
+    },
+    {
+      "shape_id": "53433f3e15014d831220240e825d0985",
+      "semantic_class": "Earphone",
+      "active_affordances": [
+        "grasp",
+        "listen"
+      ]
+    },
+    {
+      "shape_id": "u8e1a576a-91f9-4bcd-9749-0cc722034ad9",
+      "semantic_class": "Earphone",
+      "active_affordances": [
+        "grasp",
+        "listen"
+      ]
+    },
+    {
+      "shape_id": "7f0e3043da910bf92527eba99881ec2f",
+      "semantic_class": "Earphone",
+      "active_affordances": [
+        "grasp",
+        "listen"
+      ]
+    },
+    {
+      "shape_id": "aa7d667a7b5c67642b151d8b52c53b90",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "789d336e4456d8854dff7c27c1f6df72",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "63447253a06727004725f67267e31c89",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "48eaa8465573a112bba080e9e0b1ed91",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "4706b6fc43ee09358fe24cab2bc152da",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "ee490d76aac9cf342f2318fdd66be40a",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "1e42e5b37a46fd9c3202f7933a14e59b",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "82298657eaa980d323a295070ca176a0",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "6e66370dd674686ec938effd02ae5d4c",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "4c2eb778f9b6485480067e3fdc6db24c",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "wrap_grasp"
+      ]
+    },
+    {
+      "shape_id": "a16e051fe5507ae2396ca3dd50467ab",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "5562563aa6a2f57ec8995c27271d380",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "wrap_grasp"
+      ]
+    },
+    {
+      "shape_id": "e7d1773d6278ba1ba2c59a4d90e63212",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "72a7b73460850cd777939c607179153c",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "5d123380371637c330b9e09efbedfc98",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "6488a88563cb1f3b2dcb7217e1ed4196",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "7c1303d3a19a1cef51f77a6d7299806",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "3074ccca5d98c71c197894d64e83a327",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "wrap_grasp"
+      ]
+    },
+    {
+      "shape_id": "84fb2bea1b0b6701dd3adf3090c701f7",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "127b3453b1f73505a2c59a4d90e63212",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "19042f85f93a8b239f7e329438453d00",
+      "semantic_class": "Vase",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "854e7bb73afaff7591ea3afb2749822f",
+      "semantic_class": "Knife",
+      "active_affordances": [
+        "grasp",
+        "cut",
+        "stab"
+      ]
+    },
+    {
+      "shape_id": "76d4739797f4cec15d3426ee101e9f8e",
+      "semantic_class": "Knife",
+      "active_affordances": [
+        "grasp",
+        "cut",
+        "stab"
+      ]
+    },
+    {
+      "shape_id": "6ca0db952c7e2169e2bb19fbad3e4596",
+      "semantic_class": "Knife",
+      "active_affordances": [
+        "grasp",
+        "cut",
+        "stab"
+      ]
+    },
+    {
+      "shape_id": "82ebc48a41abaad2e72c243118d89f07",
+      "semantic_class": "Knife",
+      "active_affordances": [
+        "grasp",
+        "cut",
+        "stab"
+      ]
+    },
+    {
+      "shape_id": "34cb3fade2a5de47ffb638a278d56097",
+      "semantic_class": "Knife",
+      "active_affordances": [
+        "grasp",
+        "cut",
+        "stab"
+      ]
+    },
+    {
+      "shape_id": "77c55aef23f91604a4a0a1e78d057db4",
+      "semantic_class": "Knife",
+      "active_affordances": [
+        "grasp",
+        "cut",
+        "stab"
+      ]
+    },
+    {
+      "shape_id": "a98b76254bcd32c05481b689f582aa44",
+      "semantic_class": "Bowl",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "9a52843cc89cd208362be90aaa182ec6",
+      "semantic_class": "Bowl",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "4227b58665eadcefc0dc3ed657ab97f0",
+      "semantic_class": "Bowl",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "e16e27d3670853b12d4e6b2984840098",
+      "semantic_class": "Bowl",
+      "active_affordances": [
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "5afca35479b347786f0abe366609662",
+      "semantic_class": "Bag",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "10a885f5971d9d4ce858db1dc3499392",
+      "semantic_class": "Bag",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "lift",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "8aebc9a91265216e843f813f752a5e35",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "64b7cc23f9fe4196b7a867e9b35a1295",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp"
+      ]
+    },
+    {
+      "shape_id": "f1d5eb645eada0c03321831d2245cf06",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "26abb7085ac6d50250da8b99982a3057",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "74d1b8b026ed9dea3321831d2245cf06",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "8fd048fe9a092189979c556124bee033",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "6b48e8d129f22956b362845c6edb57fc",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "996932ea9d17bc9ab362845c6edb57fc",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "e9c737ddba0610f33321831d2245cf06",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "b7758e9c5ce71e1b488d970db5b03bc1",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "372e27ec3af50a91b362845c6edb57fc",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "46b445c31887a70eb362845c6edb57fc",
+      "semantic_class": "Faucet",
+      "active_affordances": [
+        "grasp",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "1dfea364-ded5-4c4d-b4d8-bf2c3c268f00",
+      "semantic_class": "Scissors",
+      "active_affordances": [
+        "grasp",
+        "cut",
+        "stab"
+      ]
+    },
+    {
+      "shape_id": "e767c4f34fdce88a9c4081063e213a15",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "aaded29a2283bb4c4920a74a78f531dc",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "5bd1493a07c13d675f1b26547b9ff327",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "6eaba6819fa9b07a37a807a435008662",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "91db88d4d0956e92a9a12c50dc330a66",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "15e7231a97ccf7953aeb14563b37e04a",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "ba5518af411cffd8cfe78be5b7b99c8d",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "dc4b21d338c4b4d1bef7854be4daf5ad",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "c4b636e2c361be9dece694d60a812f12",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "d9bac9c418667d2ba62bc668cb34e698",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "66d6590ce707340f1c7075c2bc313334",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "6a759a4b85141936e4157a1ae61981fe",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "8440ff1637f2c6d7ebe17c8dfb911d2c",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "adaceffcf1d89f9552b499dc8d840804",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "4ee8d3a617b574ee30582dab79e5c58d",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "a536c6a5f1a118feac653254a68e1397",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "d8f4c5160059ef245d79a44cb814180d",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "54f5393846bbdc64e34e21eb7fabb319",
+      "semantic_class": "Display",
+      "active_affordances": [
+        "displaY"
+      ]
+    },
+    {
+      "shape_id": "f5d8dd0309401ebac47a35332c17cce2",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3c83d6ad882270287ad11050da24bb12",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d095dd9f3dbf4083a7e870da1ab2a36d",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "387600bd541f7b502d7ee37bd88bacc0",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3d029e681e0b4a0c12bdfd84d1dcaa33",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a8d357344e421ff21e12bb4aebfe8421",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "cbbbb3aebaf2e112ca07b3f65fc99919",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8affc6302970a589febad4f49b26ec52",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "4c6c3346b5d0f071f4b6538438a0b930",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "61bc4930719717a9492d9da2668ec34c",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "f5ef49d354efe6741cda53280488fc3f",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "452115e132539be4daaaeef365d8f6e5",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "6e92bdda1bca7b72f9a4f3015fbf70",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "597f2b2153af0c544aabcf2a7cb640f9",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "18052e6175456b9e7984fb9ec7e40829",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "b3194efdf2b8031e8f6e9f07be105c48",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "544aeccfe77f230a1cf10a36e3d0884",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "b6ff694af011b45f4f52551bb6d0494",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "6fcb8bf770b8606697e2a21b8bc2d948",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3569709b421075c730bbd4cddd04c77b",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "4217f023367a28b06747dd1c5ab1ba16",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8e0832b4ee38c9743b8d5c0ebdd194c8",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "38c67c695eb4cd819e179bac86183112",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "df28bda265e0e5bd2d282edce951a03f",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "6ed95ed3e89e09ac191c3762b497eca9",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "aa88b0f05470452f7ea323bc74055b8",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "4e5c18c87a10f050e7469a3f8248f48",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "f4b6bf9253918b52944d8f8e13d63fde",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "53eaa7cca72c84f6cacd67ce2c72c02e",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "cd5ad4afabaed0d3e762624dc3c8fa2a",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "9d0b25421c13008e35836c728d324152",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "f23c1bb951fa8909bc01640b1b5116e7",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "64e77e9e5887ce95492d9da2668ec34c",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "e39308cd84103a47f4b6538438a0b930",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "70711d5a1aead05b90a9ce3e4b15521e",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "4a50449de8e26e82eacb498394990f0d",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "9214670b7c1e36bc1b1e2ecfb322ccbd",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d915d2f1664bf76e71a70be9f12ce8b0",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "268e15d6c73f3495f2c6f9bb81f9e3f6",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "88aea5f475654e491d77ac5988aa9265",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "b7c8be9dbe5ff1d540332412c5d013fb",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3dc252fd90d82b18c9be65dfbd21428b",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "7ae007a84e6e616d5781796ac0b9d597",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "6015aaa9ef170d9bfdef1c01cbd4ae0c",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "b8af96d9c542e1bab34e8f502d7c7e1a",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "6f0def5e832f3614c01e0156f398b4d2",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "9a91fe80c2cd2f37f51fa0238791f5dc",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1bb81d54471d7c1df51f77a6d7299806",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "51e14c516e45ec3b18ed59365c9648a7",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "457aed734b0a8619ff6d40d828e0167c",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d30e58a2361785683fb0851e9bc87551",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8e77d0965bd1ebc598e0d1738edd4f19",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "499c4b519c708ae84cd08aa7c510fb85",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "389db7fba32b71182165c54dcecaacb4",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a3cb39c5271c3232feec1f13d2353f3",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "48b257f80c7434cb56f6fc4b4ce1db04",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "2edba114d2e9454295bea7c29e873d16",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "eea2622d5a8ad64bcb23db7a28593905",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "7fee792f0dc5d74cf2cf6a9bef44d625",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "57dfb295c3e699ab2875319f84a135b4",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a4da5746b99209f85da16758ae613576",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "371ebb9ac02ecfd09710e093c764abec",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "f69b87648aa2c6f52ef787234c3ff353",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "400a5dbd31db947b35836c728d324152",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8ec3459ab9fa3ce8738e43095496b061",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1f501c5ed6423e259c89c86daa5af59d",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "7c7b4bdc2fc34ffdb398ef956214258e",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "faa6255bb4de99d90606ee5fb3c339a",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "77a4269a0d64d48336b0f2a1430e993a",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "917f2800d9fa9fe8c862eec8232fff1e",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "9bdb034f30c404edba1028cd22cb8779",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "92e2317fd0d0129bb910025244eec99a",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "953a6c4d742f1e44d1dcc55e36186e4e",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8aa597e8f5498bb0165de6c381540e39",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "209a904959643d0eba7afe602821e0d0",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "cc25ba35b3f6e8d3d064b65ccd89778c",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "88382b877be91b2a572f8e1c1caad99e",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "6367d64115d665ef51f77a6d7299806",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "36843ea8984df5a63719086e0b4ab8be",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a12d6ad9561fd39bca2bec46a3b47519",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "ce35ada9c4a8de2fffc6e457221b9271",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "866552d994de3a252ea98d69e91ba870",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8ff4ba87d700054546992ce9fde1b2c2",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a66d78cbf3603e8bba9df3ea0397b1a6",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "51e27bd3ee95338588d458757d655e0a",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "b59735c72cf9af0c17b431cae0dd70ed",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "ecb57b01c7ff75cd416e7824059e108",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "bce6cb5f92247eb6844690e7ee348ec2",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "28d3e0a4e4201ddb19ed4d1541e44f14",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "c55077d0b8fd893fdc4d371eb87a65ca",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8e779c0b252d4b5e118ddfdb81cc6068",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "ce23daa630833de7d9fad8aba2c312b7",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "f1c390f2a04d13f6742728b30848ed03",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "4a2766bf63caa24a4abd5da3f5ea2512",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "659a60740eb6bfa930bbd4cddd04c77b",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "e193b0d75fa674142b3e9b6eb52d35df",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "23c4d774910c9ce03c832f0140db42bc",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "fa6a5806956d82aaad484915511ccff6",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "5a960456884d2a3b04cb542e2c50eb4",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3b0ec945e7290c3a6a0677e97a0ab6ed",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "c877660e0ec15c0d22be63590e183603",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "2e17502c7a131b4061962815e1518ae1",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "cb5f7944ec02defcc6a2b7fc00a47507",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "34160b90f6abd883c731e4cb72d7c0af",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "ccabe6ab0816614dde03ab2a27ba7531",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "4608b290c2383d7c9730cb37c9a5f63b",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1eb2e372a204a61153baab6c8235f5db",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "87cdc53aec65aa0ff51f77a6d7299806",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "594d5b7f3e705a1ab3234e0da44b11e4",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "29883092cdaabd09b41b7625e8c42dfa",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8a5d60067de905336c183a120a388982",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "dfa7aa13ee696833593ebeeedbff73b",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "4e5e8af0880b0d98febad4f49b26ec52",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "5457691268846b073ca87feffb4fd9a0",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d324baae6630d7c8fb60456da917147",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "f106bc80265faaabf78fc6de5952fb84",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8f3c91049838cdf2b04cb542e2c50eb4",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "5b68a6c2baf0ad61d0de9c949c366777",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "ebf1982ccb77cf7d4c37b9ce3a3de242",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "23951f57f090116141bac0aa0782f561",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "85be4b6c37bd1e801d45bcf0f68506fa",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d04d854533d618fbfebad4f49b26ec52",
+      "semantic_class": "Chair",
+      "active_affordances": [
+        "sittable",
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3d758f0c11f01e3e3ddcd369aa279f39",
+      "semantic_class": "Bottle",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "openable",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "11fc9827d6b467467d3aa3bae1f7b494",
+      "semantic_class": "Bottle",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "openable",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "dacc6638cd62d82f42ebc0504c999b",
+      "semantic_class": "Bottle",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "openable",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "ee007f1aac12fbe549a44197486ae284",
+      "semantic_class": "Bottle",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "openable",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "134c723696216addedee8d59893c8633",
+      "semantic_class": "Bottle",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "openable",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "194f4eb1707aaf674c8b72e8da0e65c5",
+      "semantic_class": "Bottle",
+      "active_affordances": [
+        "contain",
+        "openable",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "9f2bb4a157164af19a7c9976093a710d",
+      "semantic_class": "Bottle",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "openable",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "dc687759ea93d1b72cd6cd3dc3fb5dc2",
+      "semantic_class": "Bottle",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "openable",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "19362facbca806df178e7d331e641179",
+      "semantic_class": "Microwave",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "2e311a7e8196ae5e696196068f29f233",
+      "semantic_class": "Microwave",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "a4a556292a3d9395230584014222e685",
+      "semantic_class": "Microwave",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "e0d08b4c03d1a0d36be98452b3c7a6c",
+      "semantic_class": "Microwave",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "2375dfeeab7fd8678430b7446f9e1252",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "2f0a56c30e384642c59350d819542ec7",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "ad86354fb5faf1c98a4820926b2a786",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "11beea78b1d558d4b246c4171f2c393b",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain"
+      ]
+    },
+    {
+      "shape_id": "8c7cff4d76ceef7cff900d986c9dc4b4",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "267545b2c6ec6ee1f51f77a6d7299806",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain"
+      ]
+    },
+    {
+      "shape_id": "d6523ff3e0acb768490ad276cd2af3a4",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "6d42969890762ef2ec8eb53ffeeadc85",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "c5a97a3868a2c9054c3aee8e9d3a6ffa",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "17ad636e45c233bef79e00aae9a7dcf8",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "178529522942bd9e11fc2b865c2a185b",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "26d924cab0c8e8f348d189f942cedc62",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "b8166cce2dc8ea4f8c58bec49e6e6862",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain"
+      ]
+    },
+    {
+      "shape_id": "ea48a2a501942eedde650492e45fb14f",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "ac8cdb6289d3d446c59350d819542ec7",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "fb25e1f798321c354a134d5eddec03d4",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "7e6c0a7c630cce1d4702663c3b3faf8f",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "7ed5c429313f20e079bb09dc5605a57",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "1767bd876a8b8c6e4da5feafe6f1c8fc",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "a631a1a99b21cd92b87eaf81a9afbbe",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "f99da003d6daf8743806c49633f7853a",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain"
+      ]
+    },
+    {
+      "shape_id": "4a914da1b8325f1fb2029d92310f4aeb",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "6059f5f009c40b814702663c3b3faf8f",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "13d5f9d6a7464e39f0f01f1432a517c3",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "e22f10f551cac7fc6cb99ff1a702c4e9",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain"
+      ]
+    },
+    {
+      "shape_id": "23108a41e40a49f6389b013bdebd5e94",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "37d41aa1ab8e7318534f016fc3878f48",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "81a1cbc08793679e75becd8a4c3f1866",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain"
+      ]
+    },
+    {
+      "shape_id": "a392e8e541daf1d9b33454de94308f9d",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain"
+      ]
+    },
+    {
+      "shape_id": "3076e5d4a8078a0c59350d819542ec7",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "27b87b953b733d8a4c3aee8e9d3a6ffa",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "ba1230fc38050b1bbf1d236bec6d905",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "c99ec52d66a6e89c3c8d0fdfb1cc2535",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "785b58a111b0498b9572486e5a924845",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "24b3f8b6bf4a9a7391a3d45e8887248a",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "68582049d02c7c979ebcda765f4eafa1",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "586cd9ce3d22685f2280e8623aad43f4",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "1b301a8217f3b0ae13b18ba49b3eb9b4",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain"
+      ]
+    },
+    {
+      "shape_id": "cd3c926cf4ae4564a80ff03f6dc10926",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "1b212b67e5eb90f4da5feafe6f1c8fc",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "5c2d14889827e1fc14038d588fd1342f",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "a234f5b48a26fe1d12de5317fe5b354f",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "5bf29b17ff338ef4c3aee8e9d3a6ffa",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "3edaff50f5355da2666ec9bdd91ab5f1",
+      "semantic_class": "StorageFurniture",
+      "active_affordances": [
+        "contain"
+      ]
+    },
+    {
+      "shape_id": "114cdc38d12bc5f071f2a5b51e60087e",
+      "semantic_class": "Refrigerator",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "4c2bc88bf09d76cf06da58fb2797137",
+      "semantic_class": "Refrigerator",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "52356ccfc05934f2a41386d23d519c74",
+      "semantic_class": "Refrigerator",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "bae2ac722936af7cdc53e49a7a9a15c",
+      "semantic_class": "Refrigerator",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "ec846432f3ebedf0a6f32a8797e3b9e9",
+      "semantic_class": "Mug",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "f1866a48c2fc17f85b2ecd212557fda0",
+      "semantic_class": "Mug",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "1ea9ea99ac8ed233bf355ac8109b9988",
+      "semantic_class": "Mug",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "8b1dca1414ba88cb91986c63a4d7a99a",
+      "semantic_class": "Mug",
+      "active_affordances": [
+        "grasp",
+        "contain",
+        "wrap_grasp",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "687f75ed3da5e7c5b876ea42ec76b6cd",
+      "semantic_class": "Keyboard",
+      "active_affordances": [
+        "press"
+      ]
+    },
+    {
+      "shape_id": "44ed926c35d42e38b20f6e48f6a30cbf",
+      "semantic_class": "Keyboard",
+      "active_affordances": [
+        "press"
+      ]
+    },
+    {
+      "shape_id": "b3f2a240d3dbdc47a0eb5a85db887292",
+      "semantic_class": "Keyboard",
+      "active_affordances": [
+        "press"
+      ]
+    },
+    {
+      "shape_id": "5b719bcb32b8f291f16681d085170878",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "da3e68c20b832c47a3b06ba374e12b77",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "ad50c756edb20111e76bc197b3a3ffc0",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "44a525e7793e37c5d340e35bb5304768",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "84d8b1ce802662984fa8d6439169bda4",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "74cca53996772272e91a460ae1e88b96",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "635005efb9077ca282c22b790c082c19",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "f01ca36bab1a7a1d9e9583a661702ed4",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "237e15796ba16d86e1b32bbe69d5bc15",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "b4855f52572ce2b0febad4f49b26ec52",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a80c06903eca9eef7b05ef4148fe3aff",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "763737ea91a58b0360eda59359536e76",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d1b34fc25b5ed4e42fa77440dcb93214",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8106aef3eb88f9e4578defb131c3ea1d",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "c180b07c9b0f46b9f8c3d2002c77ddb",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "6688fbb6e3fb092eb1b6b0c5ddacb607",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "c572c44eb47c2a15c43d2b61614d0d0",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3b72f2c31c5aac6ab3421b3649fb16c1",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "97e4bfc6f8d2e2fb986b72a93898270f",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "e2c7ca786fc4b050a8a813669d8b4f2",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "516f73ee8b530042593ebeeedbff73b",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "763fe8469c9d204931a818ce55e517b8",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "941c65a25cef70c184edd435e02f1ecb",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "4c5bc4f3d5a37c6dca9d5f70cc5f6d22",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "462afff41381a622ffcc22765a7dddc5",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "46cdb3dd8b6c460d473f10e6caaeca56",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "9ffd670b6eb68ae8840e9c8d11bc8e80",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "b3371ffc36150f817bb281f66a49b55",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d1950f4d38df72f59d297e74104d3ac3",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "c1254fc0d8d0625b8738e7290b6f3237",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d29dedf88bac00a21c19e7863a1c200b",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "bf6c171ab896774d2f95e2a1e9997b85",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "96db71d279b97c4ae02c30c9027468fb",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "96fa9d34fcb17ff21fc43d5b32fa230f",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "9d1f337286e7a4d39aabd1d2b22d025",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3e4cba53909d9bc8455060ebe53aefc2",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "ec7795f1efb90af9f37db3b69001ec04",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3b391b1f9337fb5490ad276cd2af3a4",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "36770c30c74a32e16dbc8927361b2733",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "190645c1f458a934c862eec8232fff1e",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "20bb1a34891588c1cce90f0d61ed7a70",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3d3e1b8e6f1cd412492d9da2668ec34c",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "e3b585b15506fa7113f96345312df593",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1f7e4805b267e71f21da01c0bdc324b2",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "cb242dc225308003de21d22522bdaf",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "74db7acb40bca6eca707ebedc87d7580",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "5dff67091a2f7ef1ab988fe471b1bd06",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "af65bb882c818f9861dcc050524e1d17",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "718679874bec63183c9bc0d98cd0376e",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "2087680eed2edc0a20bf3b65a70accd3",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "e1e7caa05e80e973308c1120d480c5b8",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "f0c1fe7cfedf97e9b91b871e750ca615",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "e1d8f005e47f3a4ead01cc66cfa1fb80",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "da1e75a8647bfd919778416969ddad32",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a7c9de3c0808584ef827070eae09df",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1d8536c4e1b1b8eec5ae767f471fad27",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "eb66e5ca3eeddee87fc7604ac712879d",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "f408befab026f5001e5e1a907376dffc",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "e37262abd76852ac00ee852f6d8aa3c",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "99a43717f3487aac63fba60e6c90121a",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d1e9a83ee99b48a49856fa70a578baeb",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8b07d458499d63f36d96c6cb347d6a90",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "201c3e44a5967cd030bbd4cddd04c77b",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "133f18648797d149e27790b0ec8671f7",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "50f1ace689c05bed30bbd4cddd04c77b",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "ce8ec2504676cf874b3c42e318f3affc",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "138c29cb642dcd6352620f29156438e2",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "4a72468fa13c36cd2bcc0cde35567dc0",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1161ca9bbd655ca17b431cae0dd70ed",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "627f4b1f48b6190b9341eeec703c4d4f",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "c736eb1545f8b7b4ed403132b02528bd",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1f8205bc25d4d5f21771ee930e861b13",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "166cb38606acc1834265eb8d6103818",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "299b3728b46d7a4de343d70bc2971644",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8d459a20748b23b8c0c6e803b020a614",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1bd555bd6f08c5f4f90f8519e58d5382",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a3db8fc07fefad03db984b8f0550fcd4",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "4804f348d4028033134ee81f8ff0778d",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "79ea27001d37617b4f7c5e1744a5e6f5",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "ff60e4b29c5cc38fceda3ac62a593e9c",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "7fef7125c14e0fc3b3ec4062c13aac32",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "cd4e8748514e028642d23b95defe1ce5",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "2fad51052bae2366377b9297f3055210",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "627b977736bac8b0a1f97bf2d7a10a96",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1bce2f4937d36446a32c566d71fa585c",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "819676c81556d0d09ed5db740d23ca46",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "91f6f0813eaf4e52707cdefe012d0353",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3068bb896d8a43c040e6664f04cec8b2",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "7a2a0c5175ea17d88101accd22c701b9",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d8f851bbc98dccc23fa92d98173c06f",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a96f4daf990b3eda53a3e8b300a51f98",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3b8d176f94c0617867dc358060e3c47b",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "2a901fa05ae444eff4b6538438a0b930",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8d01e61b216324d0f9814818e8ac1c35",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "dc0e4a9d3bb0397d5e994da5ba753c34",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "91a56c9037ba4a63a393ceda265543cf",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "37dcf713a1842b93a8699b6183baa203",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "898936a8b8e448ad1d70b774ac91773",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "e8d118117b86ab2e8884a069d9619eaf",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "c9f3ac109419150246ef4343e2399480",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "2a8a8ffd2ef41cef20768660cf080d12",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d93d1957e7a38a6619fb4103277a6b93",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a54de0e6573dabc0ac42b9d8db52fc14",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8e6254609ffacf233e5f17778b45d37e",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "bcb349231b83952a3da27ece6ae88fff",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "88789f9c90fd644550c5faea6c3af4f8",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "884a1ff382ca00d340d1d1b64916e0c7",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "ed964779023b7af85f6276ff8d24e520",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "564385b1081e9ab760eb699207aa149d",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "bfa2808f136b8f7f3c8fd4a2aec82d26",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "4c4c719ac4b61d8f812c9aaa38f9a422",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "76338ed3326689b249524cfd5973a145",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "bf899a2e47420008ef1759e0b43f0fd3",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "f76bddb92341f2a8a8a7283d9841addf",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "bce02d42bfab37b2f4f06a8cc0f0315",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "7e51fe2b0e56f2e771b7a1511b87f5b",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "8129d4c51abc3356bababe11fcea8796",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "7e651b7d860842deb612ac3ee32028ed",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "252fa50674207d749eb332cd2d2a300",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d0a4d46fd42a0c3df6cfab91d65bb91",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "891c1cd45e849766b07cbf788ba0557c",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "7a0ec4445356a79410643b0cbd7095e7",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "7a0a47c08464a493d1433b6d2f686197",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "26a28d973e40648db40f0ac0fb9a650d",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "58fc0d5a44ebbf194f6edfbf4641cd2a",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "fdf1cbe0d8aeba868c1cf3f7d7f0373",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "bc36a2facb65a01263f50818822b2585",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "bd28567361a3541d97fb366fa4051f4b",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "e263fafc76ddb82b4cc80585c0d3d970",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "d47189d9686125553caaa84ea4cea094",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "a12a759155f4d0ed7eaa96064512efab",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "dd0c4018a8b310edafaeb6535dda1ed",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "fb7124d1ea2937f252219cd24638ae38",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3822df9afd06c2d875a82b88fe6e733f",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "c9ad9501c31fae5c71a782a4379556c7",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "551bf4f010f155ea4718e6c48e1ed95d",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "7534b0ffb603e3c571a70be9f12ce8b0",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "b278b58e294a7d2bac242c3aebc81b2f",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "75c5b314933c8bccea896321ee86caf3",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "a50fe14a700587304b7b1010fff3cd07",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "62be982d61ccf61d92e675672199574",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "429d850ac1621fc176dc93c8128c2c20",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1f067718ea071a4ec804f0ac5b784b6b",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "d007026a83d6be854e48282b72e69035",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "de24c1b05f0ee7dc58674871bd9b2e6a",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "bfe05e0cf137791d1029f6318b92e21b",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "69fa3275d6aaf1dcc9ee6bf6bfac3917",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "94ef4f9589a1577e123691872d565e10",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "1b70ae39748f9b97456cbf78e1e89022",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "335bf5e7f636ea198be1375d26d1cb89",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "c3e5380fb498f749f79675bb6cb63c97",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "419412b927d11c7d8312881285c04cb3",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "aec823460d983866d23df9ad1134a651",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "9ba82ad65b1e90a1f51fa0238791f5dc",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "3eef676eb5cb9db4e56bf1253ce74bd",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "9d54c8a7ea484adea330b2d4b3aea8f9",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support"
+      ]
+    },
+    {
+      "shape_id": "b26f4075b45a3a473c75ff89cc8b70a1",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "77d20db9fe05302376e9713f57a5fcb6",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "68bdc363716f181c61b4bfc684868124",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "6b6ea2e841e2f00b60eb699207aa149d",
+      "semantic_class": "Table",
+      "active_affordances": [
+        "support",
+        "move"
+      ]
+    },
+    {
+      "shape_id": "24abc08487b7d111259864675d182396",
+      "semantic_class": "Bed",
+      "active_affordances": [
+        "layable",
+        "sittable",
+        "support"
+      ]
+    },
+    {
+      "shape_id": "6690d593663cd3db81668ccf07209203",
+      "semantic_class": "Bed",
+      "active_affordances": [
+        "layable",
+        "sittable",
+        "support"
+      ]
+    },
+    {
+      "shape_id": "f7edc3cc11e8bc43869a5f86d182e67f",
+      "semantic_class": "Bed",
+      "active_affordances": [
+        "layable",
+        "sittable",
+        "support"
+      ]
+    },
+    {
+      "shape_id": "d61eeba48577fcd511891d07929500ae",
+      "semantic_class": "Bed",
+      "active_affordances": [
+        "layable",
+        "sittable",
+        "support"
+      ]
+    },
+    {
+      "shape_id": "591262ba071ebd196c8bf2a864894125",
+      "semantic_class": "Hat",
+      "active_affordances": [
+        "grasp"
+      ]
+    },
+    {
+      "shape_id": "17507563e90313433f19716eab42752",
+      "semantic_class": "Hat",
+      "active_affordances": [
+        "grasp",
+        "wear"
+      ]
+    },
+    {
+      "shape_id": "bfe8019efc5bbb902c1963cd0990e978",
+      "semantic_class": "Hat",
+      "active_affordances": [
+        "wear"
+      ]
+    },
+    {
+      "shape_id": "51f8e472afd7edd1b3e0e60b857dde8f",
+      "semantic_class": "Hat",
+      "active_affordances": [
+        "grasp",
+        "wear"
+      ]
+    },
+    {
+      "shape_id": "f72dc1ffeae0168aadcfd37206a0d18b",
+      "semantic_class": "Laptop",
+      "active_affordances": [
+        "displaY",
+        "press"
+      ]
+    },
+    {
+      "shape_id": "e6329b09d7920f006f729e50d852de2e",
+      "semantic_class": "Laptop",
+      "active_affordances": [
+        "displaY",
+        "press"
+      ]
+    },
+    {
+      "shape_id": "66e3b7c7f2e8e9297fd8853234f5e918",
+      "semantic_class": "Laptop",
+      "active_affordances": [
+        "displaY",
+        "press"
+      ]
+    },
+    {
+      "shape_id": "6227e7dd1a391e8d54f22ce0a3592d5",
+      "semantic_class": "Laptop",
+      "active_affordances": [
+        "displaY",
+        "press"
+      ]
+    },
+    {
+      "shape_id": "5678a2173ff575d09cebe817bc1591b3",
+      "semantic_class": "Laptop",
+      "active_affordances": [
+        "displaY",
+        "press"
+      ]
+    },
+    {
+      "shape_id": "26ad81059039dfcca3e30e62a8e6f77f",
+      "semantic_class": "Laptop",
+      "active_affordances": [
+        "displaY",
+        "press"
+      ]
+    },
+    {
+      "shape_id": "1622e466794cf72998536cff5312b747",
+      "semantic_class": "Laptop",
+      "active_affordances": [
+        "displaY",
+        "press"
+      ]
+    },
+    {
+      "shape_id": "8834560018510194d8caaf6298f89d14",
+      "semantic_class": "Laptop",
+      "active_affordances": [
+        "displaY",
+        "press"
+      ]
+    },
+    {
+      "shape_id": "9887c4dfab0816a0febaf541a3d4b03e",
+      "semantic_class": "TrashCan",
+      "active_affordances": [
+        "contain",
+        "openable"
+      ]
+    },
+    {
+      "shape_id": "ccd313055ecb8799f155d75bbf62b80",
+      "semantic_class": "TrashCan",
+      "active_affordances": [
+        "contain",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "e5b7b5112e396a49b581cc9c4410f841",
+      "semantic_class": "TrashCan",
+      "active_affordances": [
+        "contain",
+        "openable",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "658247fdcc33f379cb2a965e75be701c",
+      "semantic_class": "TrashCan",
+      "active_affordances": [
+        "contain",
+        "openable",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "b401be1a08b87882f4fb4dee5181bee",
+      "semantic_class": "TrashCan",
+      "active_affordances": [
+        "contain",
+        "openable",
+        "pourable"
+      ]
+    },
+    {
+      "shape_id": "942887c8d668501681faebbdea6bd9be",
+      "semantic_class": "TrashCan",
+      "active_affordances": [
+        "contain"
+      ]
+    }
+  ]
+}

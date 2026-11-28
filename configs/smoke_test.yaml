@@ -1,0 +1,55 @@
+# Quick smoke-test configuration for CI / Local CPU verification
+
+experiment_name: cmad_smoke_test
+
+dataset:
+  data_root: data
+  full_shape_train_path: data/full-shape/full_shape_train_data.pkl
+  full_shape_val_path: data/full-shape/full_shape_val_data.pkl
+  partial_train_path: data/partial/partial_train_data.pkl
+  partial_val_path: data/partial/partial_val_data.pkl
+  rotate_val_path: data/rotate_val_data.pkl
+  num_points: 512
+  image_height: 112
+  image_width: 112
+  num_views: 4
+  num_classes: 18
+  num_semantic_categories: 23
+
+hardware:
+  device: cpu
+  num_workers: 0
+  pin_memory: false
+  use_mixed_precision: false
+  max_memory_gb: 4.0
+
+model:
+  teacher_name: pointnet2_ssg
+  teacher_in_dim: 3
+  teacher_out_dim: 18
+  teacher_feature_dim: 64
+  student_name: lightweight_vla
+  vision_backbone: mobilenet_v4
+  text_dim: 64
+  cross_attention_dim: 64
+
+loss:
+  affordance_weight: 1.0
+  distillation_feature_weight: 0.5
+  distillation_pred_weight: 0.5
+  temperature: 2.0
+
+training:
+  batch_size: 4
+  eval_batch_size: 4
+  epochs: 2
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  lr_scheduler: cosine
+  warmup_epochs: 1
+  seed: 42
+  checkpoint_dir: checkpoints/smoke_test
+  log_dir: logs/smoke_test
+  save_interval_epochs: 1
+  early_stopping_patience: 2
+

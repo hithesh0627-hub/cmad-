@@ -1,0 +1,48 @@
+# CMAD Phase 4: Optimized PointNet++ Teacher Training Configuration
+
+experiment_name: pointnet2_teacher_optimized
+
+dataset:
+  data_root: data
+  full_shape_train_path: data/full-shape/full_shape_train_data.pkl
+  full_shape_val_path: data/full-shape/full_shape_val_data.pkl
+  train_manifest: manifests/train_manifest.json
+  val_manifest: manifests/val_manifest.json
+  test_manifest: manifests/test_manifest.json
+  num_points: 2048
+  num_classes: 18
+
+hardware:
+  device: auto  # MPS on Apple Silicon, fallback to CPU
+  num_workers: 0  # 0 workers avoids multiprocess unified memory duplication
+  pin_memory: false
+  use_mixed_precision: false  # STRICTLY FALSE: float16 on MPS produces NaN in distance matrices
+  max_memory_gb: 12.0
+
+model:
+  teacher_name: pointnet2_ssg
+  in_channels: 3
+  num_classes: 18
+  feature_dim: 128
+  dropout: 0.5
+
+loss:
+  loss_type: mse  # Continuous affordance heatmap objective
+
+training:
+  batch_size: 8  # Empirically validated: 19.68 samples/s, 2.38 GB driver memory (safe on 16GB M5)
+  eval_batch_size: 16
+  epochs: 20
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  max_grad_norm: 1.0
+  lr_scheduler: cosine
+  min_lr: 0.00001
+  warmup_epochs: 1
+  seed: 42
+  checkpoint_dir: checkpoints/teacher/optimized
+  log_dir: outputs/teacher_training/optimized
+  save_interval_epochs: 1
+  early_stopping_patience: 5
+  resume_checkpoint: checkpoints/teacher/best_model.pt  # Recovered from previous verified Epoch 3
+

@@ -1,0 +1,48 @@
+experiment_name: student_smoke
+
+dataset:
+  data_root: data
+  full_shape_train_path: data/full-shape/full_shape_train_data.pkl
+  full_shape_val_path: data/full-shape/full_shape_val_data.pkl
+  num_points: 2048
+  image_height: 224
+  image_width: 224
+  num_classes: 18
+
+hardware:
+  device: auto
+  num_workers: 0
+  pin_memory: false
+  use_mixed_precision: false
+
+model:
+  student_name: cmad_student
+  num_affordances: 18
+  num_semantic_classes: 23
+  image_size: 224
+  base_channels: 32
+  query_dim: 128
+  global_dim: 1024
+
+loss:
+  lambda_affordance: 1.0
+  lambda_spatial: 0.5
+  lambda_global: 0.5
+
+training:
+  batch_size: 4
+  eval_batch_size: 8
+  epochs: 3
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  max_grad_norm: 1.0
+  lr_scheduler: cosine
+  min_lr: 0.00001
+  warmup_epochs: 0
+  seed: 42
+  checkpoint_dir: checkpoints/student/smoke_test
+  log_dir: outputs/student_training/smoke_test
+  save_interval_epochs: 1
+  early_stopping_patience: 10
+  resume_checkpoint: null
+

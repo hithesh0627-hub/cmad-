@@ -1,0 +1,49 @@
+# CMAD Phase 4: Teacher Training Smoke-Test Configuration for Recovery & Optimization
+
+experiment_name: pointnet2_teacher_smoke_opt
+
+dataset:
+  data_root: data
+  full_shape_train_path: data/full-shape/full_shape_train_data.pkl
+  full_shape_val_path: data/full-shape/full_shape_val_data.pkl
+  train_manifest: manifests/train_manifest.json
+  val_manifest: manifests/val_manifest.json
+  test_manifest: manifests/test_manifest.json
+  num_points: 512
+  num_classes: 18
+
+hardware:
+  device: auto
+  num_workers: 0
+  pin_memory: false
+  use_mixed_precision: false
+  max_memory_gb: 4.0
+
+model:
+  teacher_name: pointnet2_ssg
+  in_channels: 3
+  num_classes: 18
+  feature_dim: 128
+  dropout: 0.5
+
+loss:
+  loss_type: mse
+
+training:
+  batch_size: 4
+  eval_batch_size: 8
+  epochs: 2
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  max_grad_norm: 1.0
+  lr_scheduler: cosine
+  min_lr: 0.00001
+  warmup_epochs: 1
+  seed: 42
+  checkpoint_dir: checkpoints/teacher/smoke_test_opt
+  log_dir: outputs/teacher_training/smoke_test_opt
+  save_interval_epochs: 1
+  early_stopping_patience: 2
+  max_train_samples: 16
+  max_val_samples: 8
+

@@ -1,0 +1,8 @@
+{
+  "experiment_name": "pointnet2_teacher_smoke_test",
+  "epochs_completed": 2,
+  "best_val_mse": 0.22625309228897095,
+  "total_training_time_sec": 9.49,
+  "device": "mps",
+  "param_count": 1404114
+}
